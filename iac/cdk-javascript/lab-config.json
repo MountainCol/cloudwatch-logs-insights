@@ -9,7 +9,7 @@
     { "id": "subnet-07de4eaa6e4493579", "az": "eu-west-2a" },
     { "id": "subnet-020396a95401b6e34", "az": "eu-west-2b" }
   ],
-  "assignPublicIp": false,
+  "assignPublicIp": true,
   "webIngressCidr": "",
   "instanceType": "t3.micro",
   "generatorInstanceType": "t3.micro",

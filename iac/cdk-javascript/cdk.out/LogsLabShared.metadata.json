@@ -3,7 +3,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     },
@@ -41,7 +41,7 @@
         "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:172:54",
         "Array.map (<anonymous>)",
         "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:172:40)",
-        "Object.<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "Object.<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "Module._compile (node:internal/modules/cjs/loader:1968:14)",
         "Object..js (node:internal/modules/cjs/loader:2108:10)",
         "Module.load (node:internal/modules/cjs/loader:1690:32)",
@@ -66,7 +66,7 @@
         "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:172:54",
         "Array.map (<anonymous>)",
         "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:172:40)",
-        "Object.<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "Object.<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "Module._compile (node:internal/modules/cjs/loader:1968:14)",
         "Object..js (node:internal/modules/cjs/loader:2108:10)",
         "Module.load (node:internal/modules/cjs/loader:1690:32)",
@@ -88,8 +88,8 @@
         "new ImportedSubnet2 (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\node_modules\\aws-cdk-lib\\core\\lib\\prop-injectable.js:1:861)",
         "Subnet2.fromSubnetAttributes (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:35023)",
         "importSubnet (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:91:21)",
-        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:263:31)",
-        "Object.<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:272:31)",
+        "Object.<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "Module._compile (node:internal/modules/cjs/loader:1968:14)",
         "Object..js (node:internal/modules/cjs/loader:2108:10)",
         "Module.load (node:internal/modules/cjs/loader:1690:32)",
@@ -109,8 +109,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Instance2 in aws-cdk-lib...",
-        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:257:23)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)"
+        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:266:23)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)"
       ]
     }
   ],
@@ -122,8 +122,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:276:5)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:285:5)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     }
@@ -136,8 +136,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:277:5)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:286:5)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     }
@@ -150,8 +150,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:278:5)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:287:5)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     }
@@ -164,8 +164,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:279:5)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:288:5)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     }
@@ -178,8 +178,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:280:5)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:289:5)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     }
@@ -192,8 +192,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:281:5)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:290:5)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     }
@@ -234,7 +234,7 @@
       "data": [
         "...new Bucket2 in aws-cdk-lib...",
         "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:115:23)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     },
@@ -281,7 +281,7 @@
       "data": [
         "...new Role2 in aws-cdk-lib...",
         "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:124:22)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     }
@@ -296,7 +296,7 @@
       "data": [
         "...new Bucket2 in aws-cdk-lib...",
         "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:140:27)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     },
@@ -317,7 +317,7 @@
       "data": [
         "...new LogGroup2 in aws-cdk-lib...",
         "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:147:29)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     }
@@ -332,7 +332,7 @@
       "data": [
         "...new Trail2 in aws-cdk-lib...",
         "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:152:7)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     }
@@ -347,7 +347,7 @@
       "data": [
         "...new SecurityGroup2 in aws-cdk-lib...",
         "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:164:17)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     }
@@ -362,7 +362,22 @@
       "data": [
         "...new SubnetGroup2 in aws-cdk-lib...",
         "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:169:25)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/LogsLabShared/DbParameterGroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "DbParameterGroupD5340A4D"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new DatabaseInstance2 in aws-cdk-lib...",
+        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:183:15)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     }
@@ -376,8 +391,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new DatabaseInstance2 in aws-cdk-lib...",
-        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:175:15)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:183:15)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     }
@@ -391,8 +406,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new SecurityGroup2 in aws-cdk-lib...",
-        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:197:24)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:206:24)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     }
@@ -406,8 +421,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Role2 in aws-cdk-lib...",
-        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:202:21)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:211:21)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     }
@@ -421,8 +436,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Instance2 in aws-cdk-lib...",
-        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:257:23)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:266:23)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     }
@@ -436,8 +451,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Instance2 in aws-cdk-lib...",
-        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:257:23)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:266:23)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     }
@@ -517,7 +532,7 @@
       "data": [
         "...new Bucket2 in aws-cdk-lib...",
         "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:115:23)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)"
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)"
       ]
     },
     {
@@ -550,7 +565,7 @@
       "data": [
         "...PropertyInjectable.<anonymous> in aws-cdk-lib...",
         "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:129:14)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     }
@@ -565,7 +580,7 @@
       "data": [
         "...new Bucket2 in aws-cdk-lib...",
         "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:140:27)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)"
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)"
       ]
     },
     {
@@ -598,7 +613,7 @@
       "data": [
         "...new Trail2 in aws-cdk-lib...",
         "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:152:7)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     }
@@ -612,8 +627,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new DatabaseInstance2 in aws-cdk-lib...",
-        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:175:15)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)"
+        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:183:15)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)"
       ]
     }
   ],
@@ -626,8 +641,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.<anonymous> in aws-cdk-lib...",
-        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:206:13)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:215:13)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     }
@@ -642,7 +657,7 @@
       "data": [
         "...new Trail2 in aws-cdk-lib...",
         "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:152:7)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     }
@@ -656,8 +671,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new DatabaseInstance2 in aws-cdk-lib...",
-        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:175:15)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:16)",
+        "new SharedStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:183:15)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:432:16)",
         "...node internals..."
       ]
     }

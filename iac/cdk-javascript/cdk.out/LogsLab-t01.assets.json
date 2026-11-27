@@ -1,16 +1,16 @@
 {
   "version": "55.0.0",
   "files": {
-    "57ec77ae9556b41e648561f0bff9ba459e3f01fe790757a75b1a45efb7f0e220": {
+    "ae571066d3cb14e5252a332508bf14396da3561ecd26ad6ef6db70ef742955df": {
       "displayName": "LogsLab-t01 Template",
       "source": {
         "path": "LogsLab-t01.template.json",
         "packaging": "file"
       },
       "destinations": {
-        "827602716979-eu-west-2-492ff12c": {
+        "827602716979-eu-west-2-aff33505": {
           "bucketName": "cdk-hnb659fds-assets-827602716979-eu-west-2",
-          "objectKey": "57ec77ae9556b41e648561f0bff9ba459e3f01fe790757a75b1a45efb7f0e220.json",
+          "objectKey": "ae571066d3cb14e5252a332508bf14396da3561ecd26ad6ef6db70ef742955df.json",
           "region": "eu-west-2",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::827602716979:role/cdk-hnb659fds-file-publishing-role-827602716979-eu-west-2"
         }

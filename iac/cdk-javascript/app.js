@@ -172,9 +172,18 @@ class SharedStack extends Stack {
       vpcSubnets: { subnets: dbSubnets.map((s, i) => importSubnet(this, `DbSubnet${i}`, s)) },
       removalPolicy: RemovalPolicy.DESTROY,
     });
+    // MySQL only writes "Access denied" lines to the error log at log_error_verbosity 3 (default is 2).
+    // The default parameter group cannot be edited, so the class gets its own.
+    const dbEngine = rds.DatabaseInstanceEngine.mysql({ version: rds.MysqlEngineVersion.VER_8_0 });
+    const dbParameterGroup = new rds.ParameterGroup(this, 'DbParameterGroup', {
+      engine: dbEngine,
+      description: 'Lab 12 shared database: log access-denied errors',
+      parameters: { log_error_verbosity: '3' },
+    });
     this.db = new rds.DatabaseInstance(this, 'Db', {
       instanceIdentifier: 'labdb-shared',
-      engine: rds.DatabaseInstanceEngine.mysql({ version: rds.MysqlEngineVersion.VER_8_0 }),
+      engine: dbEngine,
+      parameterGroup: dbParameterGroup,
       instanceType: new ec2.InstanceType(dbInstanceClass),
       vpc,
       subnetGroup,

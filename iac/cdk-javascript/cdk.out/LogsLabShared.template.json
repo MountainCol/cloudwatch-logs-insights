@@ -636,6 +636,25 @@
     "aws:cdk:path": "LogsLabShared/DbSubnetGroup/Default"
    }
   },
+  "DbParameterGroupD5340A4D": {
+   "Type": "AWS::RDS::DBParameterGroup",
+   "Properties": {
+    "Description": "Lab 12 shared database: log access-denied errors",
+    "Family": "mysql8.0",
+    "Parameters": {
+     "log_error_verbosity": "3"
+    },
+    "Tags": [
+     {
+      "Key": "LabName",
+      "Value": "cloudwatch-logs-insights"
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "LogsLabShared/DbParameterGroup/Resource"
+   }
+  },
   "LogsLabSharedDbSecret3430E5EA3fdaad7efa858a3daf9490cf0a702aeb": {
    "Type": "AWS::SecretsManager::Secret",
    "Properties": {
@@ -692,6 +711,9 @@
     "CopyTagsToSnapshot": true,
     "DBInstanceClass": "db.t3.small",
     "DBInstanceIdentifier": "labdb-shared",
+    "DBParameterGroupName": {
+     "Ref": "DbParameterGroupD5340A4D"
+    },
     "DBSubnetGroupName": {
      "Ref": "DbSubnetGroup"
     },
@@ -851,15 +873,21 @@
      "Ref": "SsmParameterValueawsserviceamiamazonlinuxlatestal2023amikernel61x8664C96584B6F00A464EAD1953AFF4B05118Parameter"
     },
     "InstanceType": "t3.micro",
-    "SecurityGroupIds": [
+    "NetworkInterfaces": [
      {
-      "Fn::GetAtt": [
-       "GeneratorSg0ED92761",
-       "GroupId"
-      ]
+      "AssociatePublicIpAddress": true,
+      "DeviceIndex": "0",
+      "GroupSet": [
+       {
+        "Fn::GetAtt": [
+         "GeneratorSg0ED92761",
+         "GroupId"
+        ]
+       }
+      ],
+      "SubnetId": "subnet-02aaa27e241010c15"
      }
     ],
-    "SubnetId": "subnet-02aaa27e241010c15",
     "Tags": [
      {
       "Key": "LabName",
@@ -889,7 +917,7 @@
   "CDKMetadata": {
    "Type": "AWS::CDK::Metadata",
    "Properties": {
-    "Analytics": "v2:deflate64:H4sIAAAAAAAA/6VSTUsDMRD9Le45jdqigreuBRGElq43EZlmp2va3aRkJn4Q8t8lG7pt9SSe5mXee5nHMGM5vrmSF2fwQSNVb0etXslQMaitWCJZ7xQK+KDXQBMZSq+2yOJubTJ6DkWnP7Upbotjf9LTRPYUySyderYzbJFxvtqgYiqi+Jf7RWRqYVutvg6Z8vsPybKhYmDs0Pwx2G/zSxQaOhmWtsWUqq+HkAf0YIjBKFw4u9YtRtHahmR4tM29s36XJHschWqtr9mBbmV4SiXRPYgC1ViGCpV3mr8G72ljP+x4cBSuJhkqvzLIg29WHjdmwLACwsG/b1SoXD6FWXn4kPoudWCgQSdDzpGEuTyBa5CnzKDe0r7EIPjJxCjuPLHthitMuxzwCbVw9l3X6EogFFMi5Iqh0abpFw4OOmR06TH3vPMchbE1yg2dv4+v5eVEXpxtSOuR84Z1h3KZ6zf+1YOrGwMAAA=="
+    "Analytics": "v2:deflate64:H4sIAAAAAAAA/6VS22oCMRD9Fn2OqVXaQt+8QCkUFLdvpZQxO26ju4lkJr0Q8u8lG1ytfZI+zcm5MGezGcnR3Y0c9uCTBqrcDWq9lqFgUDuxQrLeKRTwSW+BxjJMvdohi9nGZPQS+o3+0qZ/3z/NJz+NZSuRzNaJZzvHGhkX6y0qpn4U/0q/iiwtba3V97FTPl/QLAcKBsYGzYXF/oZfo9DQyLCyNaZW7TyWPKJHQwxG4dLZja4xitpWJMOTrR6c9ftkOeAoVG19yQ50LcNzGkluQRSoRjIUqLzT/N1lfxOHZaeLo3AlyVD4tUHucvPpKbEEBw0yuhP9jJsDwxoIuxUHokDl8muZT487qWWpAQMVOhly1WTM4xlchTxhBvWerlR0hnMlRjHzxLbpHmq67g7/kpbOfugS3RQIxYQIuWCotKnaf3L4oHRYeN57jsLYEuWWrj5Gt/J6LIe9LWk9cN6wblCu8vwBb1i+Bj4DAAA="
    },
    "Metadata": {
     "aws:cdk:path": "LogsLabShared/CDKMetadata/Default"
