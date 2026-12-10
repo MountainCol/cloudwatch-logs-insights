@@ -10,6 +10,7 @@
 # Safe to run again: a server that already has a flow log to its log group is skipped.
 
 set -u
+set -o pipefail   # so a failed aws call still counts as a failure after the carriage-return filter below
 REGION="eu-west-2"; TRAINEES=""; INTERVAL=60; DRY=0
 while [ $# -gt 0 ]; do
   case "$1" in
@@ -22,7 +23,9 @@ while [ $# -gt 0 ]; do
 done
 case "$INTERVAL" in 60|600) ;; *) echo "--interval must be 60 or 600 (seconds)"; exit 2 ;; esac
 
-q() { aws --region "$REGION" "$@"; }
+# On Windows (Git Bash) the AWS CLI ends lines with a carriage return, which ends up inside variables
+# (eni-xxxx\r) and makes the API reject them. Strip it from every result.
+q() { aws --region "$REGION" "$@" | tr -d '\r'; }
 
 ROLE_NAME=$(q cloudformation describe-stacks --stack-name LogsLabShared \
   --query "Stacks[0].Outputs[?OutputKey=='FlowLogsRoleName'].OutputValue" --output text 2>/dev/null)

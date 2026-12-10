@@ -12,6 +12,9 @@
 # It shows what it found and asks before deleting, unless you pass --yes.
 
 set -u
+# Git Bash on Windows rewrites arguments that start with / (such as /aws/rds/...) into Windows paths.
+export MSYS_NO_PATHCONV=1
+export MSYS2_ARG_CONV_EXCL='*'
 REGION="eu-west-2"; TRAINEES=""; PHASE=""; YES="no"
 while [ $# -gt 0 ]; do
   case "$1" in
@@ -25,7 +28,8 @@ done
 [ -n "$TRAINEES" ] && { [ "$PHASE" = "before" ] || [ "$PHASE" = "after" ]; } || {
   echo "Usage: $0 --trainees t01,t02 --phase before|after [--region eu-west-2] [--yes]"; exit 2; }
 
-q() { aws --region "$REGION" "$@" 2>/dev/null; }
+# The AWS CLI on Windows ends lines with a carriage return; strip it so names compare correctly.
+q() { aws --region "$REGION" "$@" 2>/dev/null | tr -d '\r'; }
 FLOW_IDS=""; GROUPS_TO_DELETE=""; ALARMS=""
 
 if [ "$PHASE" = "before" ]; then
@@ -34,13 +38,13 @@ if [ "$PHASE" = "before" ]; then
     for f in $(q ec2 describe-flow-logs --filter "Name=log-group-name,Values=$G" --query 'FlowLogs[].FlowLogId' --output text); do
       FLOW_IDS="$FLOW_IDS $f"
     done
-    if [ "$(q logs describe-log-groups --log-group-name-prefix "$G" --query "logGroups[?logGroupName=='$G']|length(@)" --output text)" != "0" ]; then
+    if [ "$(q logs describe-log-groups --log-group-name-prefix "$G" --query "logGroups[?logGroupName=='$G']|length(@)" --output text)" = "1" ]; then
       GROUPS_TO_DELETE="$GROUPS_TO_DELETE $G"
     fi
   done
 else
   G="/aws/rds/instance/labdb-shared/error"
-  if [ "$(q logs describe-log-groups --log-group-name-prefix "$G" --query "logGroups[?logGroupName=='$G']|length(@)" --output text)" != "0" ]; then
+  if [ "$(q logs describe-log-groups --log-group-name-prefix "$G" --query "logGroups[?logGroupName=='$G']|length(@)" --output text)" = "1" ]; then
     GROUPS_TO_DELETE="$G"
   fi
   for t in ${TRAINEES//,/ }; do

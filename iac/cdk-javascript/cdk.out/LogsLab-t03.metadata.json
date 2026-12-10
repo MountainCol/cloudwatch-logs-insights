@@ -3,9 +3,9 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
+        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
         "Array.forEach (:)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
         "...node internals..."
       ]
     },
@@ -32,16 +32,16 @@
       "type": "aws:cdk:warning",
       "data": "No routeTableId was provided to the subnet 'subnet-02aaa27e241010c15'. Attempting to read its .routeTable.routeTableId will return null/undefined. (More info: https://github.com/aws/aws-cdk/pull/3171) [ack: @aws-cdk/aws-ec2:noSubnetRouteTableId]",
       "trace": [
-        "Annotations.addMessage (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\node_modules\\aws-cdk-lib\\core\\lib\\annotations.js:1:3506)",
-        "Annotations.addWarningV2 (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\node_modules\\aws-cdk-lib\\core\\lib\\annotations.js:1:2194)",
-        "new ImportedSubnet2 (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:53437)",
-        "new ImportedSubnet2 (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\node_modules\\aws-cdk-lib\\core\\lib\\prop-injectable.js:1:861)",
-        "Subnet2.fromSubnetAttributes (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:35023)",
-        "importSubnet (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:91:21)",
-        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:408:31)",
-        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:17",
+        "Annotations.addMessage (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\node_modules\\aws-cdk-lib\\core\\lib\\annotations.js:1:3506)",
+        "Annotations.addWarningV2 (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\node_modules\\aws-cdk-lib\\core\\lib\\annotations.js:1:2194)",
+        "new ImportedSubnet2 (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:53437)",
+        "new ImportedSubnet2 (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\node_modules\\aws-cdk-lib\\core\\lib\\prop-injectable.js:1:861)",
+        "Subnet2.fromSubnetAttributes (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:35023)",
+        "importSubnet (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:91:21)",
+        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:408:31)",
+        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:17",
         "Array.forEach (<anonymous>)",
-        "Object.<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
+        "Object.<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
         "Module._compile (node:internal/modules/cjs/loader:1968:14)",
         "Object..js (node:internal/modules/cjs/loader:2108:10)",
         "Module.load (node:internal/modules/cjs/loader:1690:32)",
@@ -61,8 +61,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Instance2 in aws-cdk-lib...",
-        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:402:17)",
-        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)"
+        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:402:17)",
+        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)"
       ]
     }
   ],
@@ -74,10 +74,10 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:422:5)",
-        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
+        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:422:5)",
+        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
         "Array.forEach (:)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
         "...node internals..."
       ]
     }
@@ -90,10 +90,10 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:5)",
-        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
+        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:423:5)",
+        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
         "Array.forEach (:)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
         "...node internals..."
       ]
     }
@@ -106,10 +106,10 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:424:5)",
-        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
+        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:424:5)",
+        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
         "Array.forEach (:)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
         "...node internals..."
       ]
     }
@@ -122,10 +122,10 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:425:5)",
-        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
+        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:425:5)",
+        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
         "Array.forEach (:)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
         "...node internals..."
       ]
     }
@@ -165,12 +165,12 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new LogGroup2 in aws-cdk-lib...",
-        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:304 (:)",
+        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:304 (:)",
         "Array.forEach (:)",
-        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:303:39)",
-        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
+        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:303:39)",
+        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
         "Array.forEach (:)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
         "...node internals..."
       ]
     }
@@ -184,12 +184,12 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new LogGroup2 in aws-cdk-lib...",
-        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:304 (:)",
+        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:304 (:)",
         "Array.forEach (:)",
-        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:303:39)",
-        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
+        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:303:39)",
+        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
         "Array.forEach (:)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
         "...node internals..."
       ]
     }
@@ -203,10 +203,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new StringParameter2 in aws-cdk-lib...",
-        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:326:5)",
-        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
+        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:326:5)",
+        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
         "Array.forEach (:)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
         "...node internals..."
       ]
     }
@@ -220,10 +220,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new SecurityGroup2 in aws-cdk-lib...",
-        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:333:19)",
-        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
+        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:333:19)",
+        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
         "Array.forEach (:)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
         "...node internals..."
       ]
     }
@@ -237,10 +237,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...MutableImport.addIngressRule in aws-cdk-lib...",
-        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:345:13)",
-        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
+        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:345:13)",
+        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
         "Array.forEach (:)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
         "...node internals..."
       ]
     }
@@ -254,10 +254,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Role2 in aws-cdk-lib...",
-        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:348:18)",
-        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
+        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:348:18)",
+        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
         "Array.forEach (:)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
         "...node internals..."
       ]
     }
@@ -271,10 +271,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Instance2 in aws-cdk-lib...",
-        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:402:17)",
-        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
+        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:402:17)",
+        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
         "Array.forEach (:)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
         "...node internals..."
       ]
     }
@@ -288,10 +288,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Instance2 in aws-cdk-lib...",
-        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:402:17)",
-        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
+        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:402:17)",
+        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
         "Array.forEach (:)",
-        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
+        "<anonymous> (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:433:12)",
         "...node internals..."
       ]
     }
@@ -318,8 +318,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.<anonymous> in aws-cdk-lib...",
-        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:355:10)",
-        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
+        "new TraineeStack (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:355:10)",
+        "C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434: (C:\\Users\\ColinHenderson\\Monitoring and Alerting in AWS\\SRE-AWS-supporting-materials\\cloudwatch-logs-insights\\iac\\cdk-javascript\\app.js:434:1)",
         "Array.forEach (:)"
       ]
     }

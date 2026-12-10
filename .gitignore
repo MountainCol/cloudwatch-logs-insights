@@ -3,9 +3,9 @@ node_modules/
 .node_modules
 
 
-
-
 cdk.out
+\cdk.out
+cdk.out/
 package-lock.json
 yarn.lock
 .cdk.staging
